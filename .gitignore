@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+
+# IDE-specific files
+.vscode/
+.idea/
+flower-tutorial/
+three-medicine-fl-demo/three_medicine_fl_demo/__pycache__
+
+# Other temp files
+*.pyc
+log.txt
